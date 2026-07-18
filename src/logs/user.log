@@ -33,3 +33,40 @@
 2026-06-23 18:57:27|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function 
 2026-06-23 22:42:19|[auth]|error:Cannot read properties of undefined (reading 'role')
 2026-06-24 02:04:59|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a3a80cb6649516ceca209e9"}}
+2026-07-18 02:20:29|[auth]|info:{"event":"Update User_Avatar_attempt","body":{}}
+2026-07-18 02:23:55|[auth]|info:{"event":"Update User_Avatar_attempt","body":{}}
+2026-07-18 02:25:18|[auth]|info:{"event":"Update User_Avatar_attempt","body":{}}
+2026-07-18 02:29:28|[auth]|info:{"event":"Update User_Avatar_attempt","body":{}}
+2026-07-18 02:31:13|[auth]|error:Cannot destructure property 'id' of 'req.body' as it is undefined.
+2026-07-18 02:31:48|[auth]|error:Cannot access 'user' before initialization
+2026-07-18 02:32:49|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 02:33:54|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 02:34:31|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:12:21|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:13:51|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:13:54|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:13:55|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:14:48|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:15:18|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:15:50|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:32:46|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:33:25|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:34:10|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:35:57|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:36:33|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:38:37|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:38:58|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:43:34|[auth]|error:Cannot read properties of undefined (reading 'id')
+2026-07-18 03:44:07|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:47:56|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:48:15|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 03:48:58|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function model
+2026-07-18 12:17:08|[auth]|error:data and hash arguments required
+2026-07-18 12:18:07|[auth]|error:data and hash arguments required
+2026-07-18 12:18:50|[auth]|error:data and hash arguments required
+2026-07-18 19:26:46|[auth]|error:data and hash arguments required
+2026-07-18 19:29:16|[auth]|error:data and hash arguments required
+2026-07-18 19:31:19|[auth]|error:data and hash arguments required
+2026-07-18 19:32:31|[auth]|error:data and hash arguments required
+2026-07-18 19:32:44|[auth]|error:data and hash arguments required
+2026-07-18 19:33:25|[auth]|error:data and hash arguments required

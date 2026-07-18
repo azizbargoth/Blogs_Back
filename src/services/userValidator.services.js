@@ -14,6 +14,7 @@ const newUserschema = Joi.object({
   isActive:Joi.boolean().default(false),
 
   isVerified:Joi.boolean().default(false),
+  avatar:Joi.string(),
   access_token: [Joi.string(), Joi.number()],
 
   // birth_year: Joi.number().integer().min(1900).max(2013),

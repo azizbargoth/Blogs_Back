@@ -1,6 +1,7 @@
 const mongoose = require('mongoose');
 const bcrypt = require('bcrypt');
 const validator = require('validator');
+const { string } = require('joi');
 
 require('dotenv').config();
 const saltRounds=process.env.BYCRPT_SALT_ROUNDS || 10;
@@ -51,7 +52,7 @@ const userSchema = new Schema({
         required: [true, "Password is required"],
         trim: true,
         minlength: [8, "Password must be at least 8 characters"],
-        select: false, // Never returned in queries by default
+        // select: false, // Never returned in queries by default
         validate: {
             validator(value) {
             return PASSWORD_REGEX.test(value);

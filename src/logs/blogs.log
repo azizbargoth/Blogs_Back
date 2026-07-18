@@ -8,3 +8,81 @@
 2026-06-26 01:40:35|[auth]|error:Cannot read properties of undefined (reading 'filename')
 2026-06-26 01:58:25|[auth]|error:i is not defined
 2026-06-26 01:58:52|[auth]|error:i is not defined
+2026-07-09 08:59:58|[auth]|error:Cannot read properties of undefined (reading 'path')
+2026-07-09 09:02:11|[auth]|error:Cannot read properties of undefined (reading 'path')
+2026-07-09 09:04:15|[auth]|error:The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+2026-07-09 09:05:01|[auth]|error:The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+2026-07-09 09:06:24|[auth]|error:The "path" argument must be of type string or an instance of Buffer or URL. Received undefined
+2026-07-09 09:07:43|[auth]|error:deletedPaths is not defined
+2026-07-09 10:53:36|[auth]|error:Cast to ObjectId failed for value "6a4eb2edeac51a093d7a913" (type string) at path "_id" for model "Blogs"
+2026-07-09 10:53:52|[auth]|error:Cast to ObjectId failed for value "6a4eb2edeac51a093d7a913" (type string) at path "_id" for model "Blogs"
+2026-07-09 10:54:13|[auth]|error:deletedPath is not defined
+2026-07-09 11:01:35|[auth]|error:deletedPath is not defined
+2026-07-09 11:04:35|[auth]|error:Cannot read properties of undefined (reading 'map')
+2026-07-09 11:05:00|[auth]|error:deletedPath is not defined
+2026-07-09 11:06:40|[auth]|error:Cannot access 'blog' before initialization
+2026-07-09 11:07:21|[auth]|error:deletedPaths is not defined
+2026-07-09 11:08:02|[auth]|error:deletedPaths is not defined
+2026-07-09 11:08:36|[auth]|error:fullPath is not defined
+2026-07-10 15:58:11|[auth]|error:Cast to ObjectId failed for value "6a50e8490a51fdf7678aca0" (type string) at path "_id" for model "Blogs"
+2026-07-10 15:58:33|[auth]|error:path is not defined
+2026-07-10 16:19:59|[auth]|error:Blogs validation failed: title: the blog title must be at least 3 characters, content: the blog content must be at least 10 characters
+2026-07-10 16:20:15|[auth]|error:Blogs validation failed: content: the blog content must be at least 10 characters
+2026-07-10 16:37:06|[auth]|error:Blogs validation failed: title: the blog title is required
+2026-07-10 19:08:19|[auth]|error:Cannot read properties of undefined (reading 'title')
+2026-07-10 19:10:48|[auth]|error:Cannot read properties of undefined (reading 'title')
+2026-07-10 19:11:02|[auth]|error:Cannot read properties of undefined (reading 'title')
+2026-07-10 19:17:53|[auth]|error:Cannot set headers after they are sent to the client
+2026-07-10 19:18:42|[auth]|error:Cannot set headers after they are sent to the client
+2026-07-16 19:03:39|[auth]|info:Aziz
+2026-07-16 19:03:39|[auth]|error:Cast to ObjectId failed for value "{}" (type Object) at path "_id" for model "Blogs"
+2026-07-16 19:05:24|[auth]|info:Aziz
+2026-07-16 19:05:24|[auth]|error:Cast to ObjectId failed for value "{}" (type Object) at path "_id" for model "Blogs"
+2026-07-16 19:05:38|[auth]|info:Aziz
+2026-07-16 19:05:38|[auth]|error:Cast to ObjectId failed for value "{}" (type Object) at path "_id" for model "Blogs"
+2026-07-16 19:05:50|[auth]|info:Aziz
+2026-07-16 19:05:50|[auth]|error:Cast to ObjectId failed for value "{}" (type Object) at path "_id" for model "Blogs"
+2026-07-16 19:06:18|[auth]|info:Aziz
+2026-07-16 19:06:18|[auth]|error:Schema hasn't been registered for model "users".
+Use mongoose.model(name, schema)
+2026-07-16 19:06:33|[auth]|info:undefined
+2026-07-16 19:06:33|[auth]|error:Schema hasn't been registered for model "users".
+Use mongoose.model(name, schema)
+2026-07-16 19:07:15|[auth]|error:Schema hasn't been registered for model "users".
+Use mongoose.model(name, schema)
+2026-07-16 19:08:18|[auth]|error:Schema hasn't been registered for model "users".
+Use mongoose.model(name, schema)
+2026-07-16 19:09:40|[auth]|info:undefined
+2026-07-16 19:09:40|[auth]|error:Schema hasn't been registered for model "users".
+Use mongoose.model(name, schema)
+2026-07-16 19:09:51|[auth]|info:undefined
+2026-07-16 19:09:51|[auth]|error:Schema hasn't been registered for model "users".
+Use mongoose.model(name, schema)
+2026-07-16 19:10:48|[auth]|info:Aziz
+2026-07-16 19:10:48|[auth]|error:Schema hasn't been registered for model "users".
+Use mongoose.model(name, schema)
+2026-07-16 19:12:22|[auth]|info:Aziz
+2026-07-16 22:09:35|[auth]|info:Aziz
+2026-07-16 22:10:46|[auth]|info:Aziz
+2026-07-16 22:10:46|[auth]|error:Schema hasn't been registered for model "users".
+Use mongoose.model(name, schema)
+2026-07-16 22:11:43|[auth]|info:Aziz
+2026-07-16 22:14:50|[auth]|info:Aziz
+2026-07-16 22:14:50|[auth]|error:blogs.count is not a function
+2026-07-16 22:15:43|[auth]|info:Aziz
+2026-07-16 22:15:43|[auth]|error:Blog.find(...).count is not a function
+2026-07-16 22:19:24|[auth]|info:Aziz
+2026-07-16 22:19:24|[auth]|error:Cannot set headers after they are sent to the client
+2026-07-16 22:20:41|[auth]|info:Aziz
+2026-07-16 22:21:08|[auth]|info:Aziz
+2026-07-16 22:21:24|[auth]|info:Aziz
+2026-07-16 22:21:37|[auth]|info:Aziz
+2026-07-16 22:22:31|[auth]|info:Aziz
+2026-07-16 22:25:32|[auth]|info:Aziz
+2026-07-16 22:25:32|[auth]|error:Schema hasn't been registered for model "users".
+Use mongoose.model(name, schema)
+2026-07-16 22:26:21|[auth]|info:yman
+2026-07-16 22:26:21|[auth]|error:Schema hasn't been registered for model "users".
+Use mongoose.model(name, schema)
+2026-07-17 10:35:19|[auth]|info:yman
+2026-07-17 10:35:42|[auth]|info:Aziz

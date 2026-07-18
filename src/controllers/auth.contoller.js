@@ -13,8 +13,9 @@ const userController={
             let data=req.body;
             const emailExists=await User.findOne({email:data.email});
             if(emailExists){
-                return res.status(403).json({message:"Email already exists??"});
+                return res.status(409).json({message:"Email already exists??"});
             }
+            
             let user=await User.create(data);
                   logger.info({event: "register_success",userId: user._id,email: user.email,});
 

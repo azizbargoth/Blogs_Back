@@ -1,38 +1,28 @@
 const express = require("express");
 const router = express.Router();
 const blogController = require("../controllers/blog.controller");
-const blogUploads = require("../middleware/blog.middleware");
+const {blogUpload,validateNewBlog,validateMongoId,validateUpdateBlog} = require("../middleware/blog.middleware");
 const auth=require("../middleware/authValidation.middleware") 
-
+router.use(auth.authentication);
 router
   .route("/")
   .post(
-    auth.authentication,
-    blogUploads.array("image", 10),
-    blogController.addNewBlog
+    
+    blogUpload.array("image", 10),
+    blogController.addNewBlog,
   )
-  .get(
-    auth.authentication,
-    blogController.getBlogs
-  );
+  .get( blogController.getBlogs);
   router
   .route("/:id")
   .patch(
-    auth.authentication,
-    blogUploads.array("image", 10), // only if image can be updated
-    blogController.updateBlog
+     validateMongoId,
+     blogUpload.array("image", 10), // only if image can be updated
+    blogController.updateBlog ,   
   )
-  .delete(
-    auth.authentication,
+  .delete( 
+    validateMongoId,
+    validateNewBlog,
     blogController.deleteBlog
   );
-router
-  .route("/:id")
-  .patch(
-    auth.authentication,
-    blogUploads.array("image", 10), // only if image can be updated
-    blogController.updateBlog,
-  )
-  .delete(auth.authentication, blogController.deleteBlog);
-
+router.route("/getAllBlogs").get(auth.adminAuthorization,blogController.viewAllBlogs)
 module.exports = router;
