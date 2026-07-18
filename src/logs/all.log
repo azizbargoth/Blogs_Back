@@ -1,0 +1,89 @@
+2026-06-20 10:26:41|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-22 17:06:07|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-22 17:51:27|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"121212"}}
+2026-06-22 17:52:25|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"121212"}}
+2026-06-22 21:01:25|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a312d1f4b5b366c18f01572"}}
+2026-06-22 21:02:53|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a312d1f4b5b366c18f01572"}}
+2026-06-22 21:03:14|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-22 21:04:03|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 12:11:46|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 13:02:16|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:04:04|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:04:04|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:04:37|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:04:37|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:04:56|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:04:56|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:05:17|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:05:17|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:05:57|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:05:57|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:06:57|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:06:57|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:07:10|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:07:10|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:08:43|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:08:43|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:12:39|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:12:39|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:18:53|[auth]|error:Cannot access 'token' before initialization
+2026-06-23 13:19:34|[auth]|error:Cannot read properties of undefined (reading 'access')
+2026-06-23 13:24:02|[auth]|error:Cannot read properties of undefined (reading 'access')
+2026-06-23 13:24:19|[auth]|error:Cannot read properties of undefined (reading 'access_token')
+2026-06-23 13:26:28|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 13:26:39|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 14:59:41|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 15:00:41|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 15:01:25|[auth]|error:Cannot read properties of undefined (reading 'access_token')
+2026-06-23 15:05:42|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 15:09:23|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a312d1f4b5b366c18f01572"}}
+2026-06-23 15:09:23|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 15:30:51|[auth]|warn:"username" is required
+2026-06-23 15:31:19|[auth]|info:{"event":"register_attempt","body":{"username":"aziz3","name":"Aziz2","password":"123456789@Aa","email":"Aziz3@gmail.com","age":22,"role":"Admin","isActive":true,"isVerified":true}}
+2026-06-23 15:33:06|[auth]|info:{"event":"register_attempt","body":{"username":"aziz3","name":"Aziz2","password":"123456789@Aa","email":"Aziz3@gmail.com","age":22,"role":"Admin","isActive":true,"isVerified":true}}
+2026-06-23 15:33:54|[auth]|info:{"event":"register_attempt","body":{"username":"aziz3","name":"Aziz2","password":"123456789@Aa","email":"Aziz3@gmail.com","age":22,"role":"Admin","isActive":true,"isVerified":true}}
+2026-06-23 15:33:54|[auth]|error:User.findne is not a function
+2026-06-23 15:48:49|[auth]|info:{"event":"register_attempt","body":{"username":"aziz3","name":"Aziz2","password":"123456789@Aa","email":"Aziz3@gmail.com","age":22,"role":"Admin","isActive":true,"isVerified":true}}
+2026-06-23 15:48:49|[auth]|error:User.findne is not a function
+2026-06-23 15:49:15|[auth]|info:{"event":"register_attempt","body":{"username":"aziz3","name":"Aziz2","password":"123456789@Aa","email":"Aziz3@gmail.com","age":22,"role":"Admin","isActive":true,"isVerified":true}}
+2026-06-23 15:49:16|[auth]|info:{"event":"register_success","userId":"6a3a80cb6649516ceca209e9","email":"aziz3@gmail.com"}
+2026-06-23 15:49:56|[auth]|info:{"event":"register_attempt","body":{"username":"Etab","name":"Etab","password":"123456789@Aa","email":"etab@gmail.com","age":22,"role":"User","isActive":true,"isVerified":true}}
+2026-06-23 15:49:56|[auth]|error:User validation failed: role: `User` is not a valid enum value for path `role`.
+2026-06-23 15:50:04|[auth]|info:{"event":"register_attempt","body":{"username":"Etab","name":"Etab","password":"123456789@Aa","email":"etab@gmail.com","age":22,"role":"user","isActive":true,"isVerified":true}}
+2026-06-23 15:50:04|[auth]|info:{"event":"register_success","userId":"6a3a80fc6649516ceca209eb","email":"etab@gmail.com"}
+2026-06-23 15:50:30|[auth]|info:{"event":"register_attempt","body":{"username":"Ahmad","name":"ahmad","password":"123456789@Aa","email":"ahmad@gmail.com","age":22,"role":"user","isActive":true,"isVerified":true}}
+2026-06-23 15:50:30|[auth]|info:{"event":"register_success","userId":"6a3a81166649516ceca209ec","email":"ahmad@gmail.com"}
+2026-06-23 15:50:46|[auth]|info:{"event":"register_attempt","body":{"username":"Omran","name":"Omran","password":"123456789@Aa","email":"omran@gmail.com","age":22,"role":"user","isActive":true,"isVerified":true}}
+2026-06-23 15:50:46|[auth]|info:{"event":"register_success","userId":"6a3a81266649516ceca209ed","email":"omran@gmail.com"}
+2026-06-23 15:51:46|[auth]|info:{"event":"register_attempt","body":{"username":"yman","name":"Omran","password":"123456789@Aa","email":"yaman@gmail.com","age":22,"role":"Manager","isActive":true,"isVerified":true}}
+2026-06-23 15:51:46|[auth]|info:{"event":"register_success","userId":"6a3a81626649516ceca209ee","email":"yaman@gmail.com"}
+2026-06-23 15:53:47|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 15:54:07|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81166649516ceca209ec\",\"emai\":\"ahmad@gmail.com\""}
+2026-06-23 16:03:46|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"email\":\"aziz@gmail.com\""}
+2026-06-23 18:57:27|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function 
+2026-06-23 19:11:32|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81266649516ceca209ed\",\"email\":\"omran@gmail.com\""}
+2026-06-23 22:42:19|[auth]|error:Cannot read properties of undefined (reading 'role')
+2026-06-24 02:03:21|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81266649516ceca209ed\",\"email\":\"omran@gmail.com\""}
+2026-06-24 02:04:44|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81626649516ceca209ee\",\"email\":\"yaman@gmail.com\""}
+2026-06-24 02:04:59|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a3a80cb6649516ceca209e9"}}
+2026-06-26 00:53:14|[auth]|error:user is not defined
+2026-06-26 00:53:41|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81626649516ceca209ee\",\"email\":\"yaman@gmail.com\""}
+2026-06-26 00:53:53|[auth]|error:user is not defined
+2026-06-26 01:14:24|[auth]|error:Blogs validation failed: content: the blog content must be at least 10 characters
+2026-06-26 01:24:57|[auth]|error:foreach is not defined
+2026-06-26 01:25:24|[auth]|error:forEach is not defined
+2026-06-26 01:25:47|[auth]|error:forEach is not defined
+2026-06-26 01:40:07|[auth]|error:index is not defined
+2026-06-26 01:40:35|[auth]|error:Cannot read properties of undefined (reading 'filename')
+2026-06-26 01:58:25|[auth]|error:i is not defined
+2026-06-26 01:58:52|[auth]|error:i is not defined
+2026-06-26 10:15:26|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"email\":\"aziz@gmail.com\""}
+2026-06-26 10:21:04|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81166649516ceca209ec\",\"email\":\"ahmad@gmail.com\""}
+2026-06-26 10:21:59|[auth]|info:{"event":"register_attempt","body":{"username":"Etab","name":"Etab","password":"123456789@Aa","email":"etab@gmail.com","age":22,"role":"user","isActive":true,"isVerified":true}}
+2026-06-26 10:21:59|[auth]|error:User validation failed: role: `user` is not a valid enum value for path `role`.
+2026-06-26 10:22:09|[auth]|info:{"event":"register_attempt","body":{"username":"Etab","name":"Etab","password":"123456789@Aa","email":"etab@gmail.com","age":22,"role":"User","isActive":true,"isVerified":true}}
+2026-06-26 10:22:09|[auth]|info:{"event":"register_success","userId":"6a3e28a1c18a067ddb856d02","email":"etab@gmail.com"}
+2026-06-26 10:22:46|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3e28a1c18a067ddb856d02\",\"email\":\"etab@gmail.com\""}
+2026-06-26 10:48:24|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81266649516ceca209ed\",\"email\":\"omran@gmail.com\""}
+2026-06-26 10:49:54|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81266649516ceca209ed\",\"email\":\"omran@gmail.com\""}
+2026-06-26 11:11:00|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81166649516ceca209ec\",\"email\":\"ahmad@gmail.com\""}

@@ -1,0 +1,35 @@
+2026-06-22 17:51:27|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"121212"}}
+2026-06-22 17:52:25|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"121212"}}
+2026-06-22 21:01:25|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a312d1f4b5b366c18f01572"}}
+2026-06-22 21:02:53|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a312d1f4b5b366c18f01572"}}
+2026-06-22 21:03:14|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-22 21:04:03|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:02:16|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:04:04|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:04:04|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:04:37|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:04:37|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:04:56|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:04:56|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:05:17|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:05:17|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:05:57|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:05:57|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:06:57|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:06:57|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:07:10|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:07:10|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:08:43|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:08:43|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:12:39|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a33ff37e28cf322d3c741e4"}}
+2026-06-23 13:12:39|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 13:18:53|[auth]|error:Cannot access 'token' before initialization
+2026-06-23 13:19:34|[auth]|error:Cannot read properties of undefined (reading 'access')
+2026-06-23 13:24:02|[auth]|error:Cannot read properties of undefined (reading 'access')
+2026-06-23 13:24:19|[auth]|error:Cannot read properties of undefined (reading 'access_token')
+2026-06-23 15:01:25|[auth]|error:Cannot read properties of undefined (reading 'access_token')
+2026-06-23 15:09:23|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a312d1f4b5b366c18f01572"}}
+2026-06-23 15:09:23|[auth]|error:Cannot set headers after they are sent to the client
+2026-06-23 18:57:27|[auth]|error:The first argument must be of type string or an instance of Buffer, ArrayBuffer, or Array or an Array-like Object. Received function 
+2026-06-23 22:42:19|[auth]|error:Cannot read properties of undefined (reading 'role')
+2026-06-24 02:04:59|[auth]|info:{"event":"DeleteUser_attempt","body":{"id":"6a3a80cb6649516ceca209e9"}}

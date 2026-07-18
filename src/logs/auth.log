@@ -1,0 +1,43 @@
+2026-06-20 10:26:41|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-22 17:06:07|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 12:11:46|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 13:26:28|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 13:26:39|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 14:59:41|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 15:00:41|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 15:05:42|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 15:31:19|[auth]|info:{"event":"register_attempt","body":{"username":"aziz3","name":"Aziz2","password":"123456789@Aa","email":"Aziz3@gmail.com","age":22,"role":"Admin","isActive":true,"isVerified":true}}
+2026-06-23 15:33:06|[auth]|info:{"event":"register_attempt","body":{"username":"aziz3","name":"Aziz2","password":"123456789@Aa","email":"Aziz3@gmail.com","age":22,"role":"Admin","isActive":true,"isVerified":true}}
+2026-06-23 15:33:54|[auth]|info:{"event":"register_attempt","body":{"username":"aziz3","name":"Aziz2","password":"123456789@Aa","email":"Aziz3@gmail.com","age":22,"role":"Admin","isActive":true,"isVerified":true}}
+2026-06-23 15:33:54|[auth]|error:User.findne is not a function
+2026-06-23 15:48:49|[auth]|info:{"event":"register_attempt","body":{"username":"aziz3","name":"Aziz2","password":"123456789@Aa","email":"Aziz3@gmail.com","age":22,"role":"Admin","isActive":true,"isVerified":true}}
+2026-06-23 15:48:49|[auth]|error:User.findne is not a function
+2026-06-23 15:49:15|[auth]|info:{"event":"register_attempt","body":{"username":"aziz3","name":"Aziz2","password":"123456789@Aa","email":"Aziz3@gmail.com","age":22,"role":"Admin","isActive":true,"isVerified":true}}
+2026-06-23 15:49:16|[auth]|info:{"event":"register_success","userId":"6a3a80cb6649516ceca209e9","email":"aziz3@gmail.com"}
+2026-06-23 15:49:56|[auth]|info:{"event":"register_attempt","body":{"username":"Etab","name":"Etab","password":"123456789@Aa","email":"etab@gmail.com","age":22,"role":"User","isActive":true,"isVerified":true}}
+2026-06-23 15:49:56|[auth]|error:User validation failed: role: `User` is not a valid enum value for path `role`.
+2026-06-23 15:50:04|[auth]|info:{"event":"register_attempt","body":{"username":"Etab","name":"Etab","password":"123456789@Aa","email":"etab@gmail.com","age":22,"role":"user","isActive":true,"isVerified":true}}
+2026-06-23 15:50:04|[auth]|info:{"event":"register_success","userId":"6a3a80fc6649516ceca209eb","email":"etab@gmail.com"}
+2026-06-23 15:50:30|[auth]|info:{"event":"register_attempt","body":{"username":"Ahmad","name":"ahmad","password":"123456789@Aa","email":"ahmad@gmail.com","age":22,"role":"user","isActive":true,"isVerified":true}}
+2026-06-23 15:50:30|[auth]|info:{"event":"register_success","userId":"6a3a81166649516ceca209ec","email":"ahmad@gmail.com"}
+2026-06-23 15:50:46|[auth]|info:{"event":"register_attempt","body":{"username":"Omran","name":"Omran","password":"123456789@Aa","email":"omran@gmail.com","age":22,"role":"user","isActive":true,"isVerified":true}}
+2026-06-23 15:50:46|[auth]|info:{"event":"register_success","userId":"6a3a81266649516ceca209ed","email":"omran@gmail.com"}
+2026-06-23 15:51:46|[auth]|info:{"event":"register_attempt","body":{"username":"yman","name":"Omran","password":"123456789@Aa","email":"yaman@gmail.com","age":22,"role":"Manager","isActive":true,"isVerified":true}}
+2026-06-23 15:51:46|[auth]|info:{"event":"register_success","userId":"6a3a81626649516ceca209ee","email":"yaman@gmail.com"}
+2026-06-23 15:53:47|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"emai\":\"aziz@gmail.com\""}
+2026-06-23 15:54:07|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81166649516ceca209ec\",\"emai\":\"ahmad@gmail.com\""}
+2026-06-23 16:03:46|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"email\":\"aziz@gmail.com\""}
+2026-06-23 19:11:32|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81266649516ceca209ed\",\"email\":\"omran@gmail.com\""}
+2026-06-24 02:03:21|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81266649516ceca209ed\",\"email\":\"omran@gmail.com\""}
+2026-06-24 02:04:44|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81626649516ceca209ee\",\"email\":\"yaman@gmail.com\""}
+2026-06-26 00:53:41|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81626649516ceca209ee\",\"email\":\"yaman@gmail.com\""}
+2026-06-26 10:15:26|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a313053e4efc63defdfa2ae\",\"email\":\"aziz@gmail.com\""}
+2026-06-26 10:21:04|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81166649516ceca209ec\",\"email\":\"ahmad@gmail.com\""}
+2026-06-26 10:21:59|[auth]|info:{"event":"register_attempt","body":{"username":"Etab","name":"Etab","password":"123456789@Aa","email":"etab@gmail.com","age":22,"role":"user","isActive":true,"isVerified":true}}
+2026-06-26 10:21:59|[auth]|error:User validation failed: role: `user` is not a valid enum value for path `role`.
+2026-06-26 10:22:09|[auth]|info:{"event":"register_attempt","body":{"username":"Etab","name":"Etab","password":"123456789@Aa","email":"etab@gmail.com","age":22,"role":"User","isActive":true,"isVerified":true}}
+2026-06-26 10:22:09|[auth]|info:{"event":"register_success","userId":"6a3e28a1c18a067ddb856d02","email":"etab@gmail.com"}
+2026-06-26 10:22:46|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3e28a1c18a067ddb856d02\",\"email\":\"etab@gmail.com\""}
+2026-06-26 10:48:24|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81266649516ceca209ed\",\"email\":\"omran@gmail.com\""}
+2026-06-26 10:49:54|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81266649516ceca209ed\",\"email\":\"omran@gmail.com\""}
+2026-06-26 11:11:00|[auth]|info:{"event":"login_attempt","body":"\"id\":\"6a3a81166649516ceca209ec\",\"email\":\"ahmad@gmail.com\""}
